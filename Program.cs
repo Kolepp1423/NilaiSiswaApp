@@ -7,4 +7,14 @@ Console.Write("Nama Siswa: ")
 nama = Console.ReadLine();
 
 Console.Write("Nilai: ");
-nilai = int.Parse(Console.ReadLine()); 
+nilai = int.Parse(Console.ReadLine());
+
+if  (nilai >= 75)
+{
+    Console.WriteLine("Selamat, Kamu lulus!");
+
+}
+else
+{ 
+    Console.WriteLine("Maaf,Kamu Beyum yuyus!");
+}    
